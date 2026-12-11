@@ -60,3 +60,36 @@ footer a{color:var(--muted);margin:0 .5rem}
 .stories a:hover b{text-decoration:underline;text-underline-offset:.18em}
 .more{margin:1.25rem 0 0}
 @media (max-width:420px){.stories a{grid-template-columns:7.5rem 1fr}.stories img{width:7.5rem}}
+
+/* ===== home v2: wide layout, narrow reading text ===== */
+.home .page{max-width:72rem;padding:0 clamp(1.25rem,4vw,2.5rem) 4rem;margin-top:-9rem}
+.home .intro{display:grid;gap:2.5rem;align-items:start}
+.home .intro-text{max-width:34rem}
+.home .intro-text .lead{margin-bottom:0}
+.home .join{background:#fff8ea;border:1px solid var(--sand);border-radius:12px;padding:1.75rem;box-shadow:0 14px 40px rgba(122,74,16,.10)}
+.home .join h2{font-weight:400;color:var(--honey-deep);font-size:1.45rem;line-height:1.25;margin:0 0 .6rem}
+.home .join p{margin:0 0 1rem;font-size:1rem}
+.home .join .signup{background:transparent;border:0;padding:0;margin:0}
+.home .join .fine{margin-top:1rem}
+.home .block{border-top:1px solid var(--sand);margin-top:4rem;padding-top:2.25rem}
+.home .block > h2{font-weight:400;color:var(--honey-deep);font-size:1.7rem;margin:0 0 1.25rem}
+.home .stories{display:grid;grid-template-columns:1fr;gap:2rem;margin:0}
+.home .stories a{display:block;color:var(--ink);text-decoration:none}
+.home .stories img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:.9rem}
+.home .stories b{display:block;font-weight:400;font-size:1.3rem;line-height:1.3;color:var(--honey-deep);margin-bottom:.3rem}
+.home .stories span{color:var(--muted);font-size:1rem}
+.home .stories a:hover b,.home .stories a:focus-visible b{text-decoration:underline;text-underline-offset:.18em}
+.home .about{grid-template-columns:9rem 1fr;gap:2rem;border-top:1px solid var(--sand);margin-top:4rem;padding-top:2.5rem}
+.home .about img{width:9rem;height:9rem}
+.home .about div{max-width:36rem}
+.fine{font-size:.85rem}
+@media (min-width:860px){
+  .home .intro{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:4rem}
+  .home .join{margin-top:3.2rem}
+  .home .stories{grid-template-columns:1fr 1fr;gap:2.5rem}
+}
+@media (max-width:520px){
+  .home .page{margin-top:-6rem}
+  .home .about{grid-template-columns:5.5rem 1fr;gap:1.1rem}
+  .home .about img{width:5.5rem;height:5.5rem}
+}
