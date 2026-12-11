@@ -134,3 +134,8 @@ footer a{color:var(--muted);margin:0 .5rem}
 .big-steps{margin:0;padding-left:1.4rem}
 .big-steps li{margin:0 0 1rem}
 .big-steps li:last-child{margin:0}
+.alert{background:#fde9c8;border:2px solid #c0761b;border-left-width:8px;border-radius:10px;padding:1rem 1.2rem;margin:0 0 1.5rem}
+.alert p{margin:0 0 .4rem}
+.alert p:last-child{margin:0}
+.alert-title{font-size:1.2rem;font-weight:bold;color:#7a3e05}
+.note-tabs{font-family:Helvetica,Arial,sans-serif;font-size:.9rem;font-weight:600;color:var(--amber-ink);background:#fde9c8;border-radius:6px;padding:.45rem .7rem;margin:.6rem 0 0}
