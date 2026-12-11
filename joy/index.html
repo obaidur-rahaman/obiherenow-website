@@ -9,7 +9,24 @@
 <meta property="og:description" content="A free 6-minute video and one small story every week from Obi Here Now.">
 <meta property="og:image" content="https://obiherenow.com/img/hero.jpg">
 <link rel="stylesheet" href="/style.css?v=20261211">
-<!-- SENDER_UNIVERSAL_SCRIPT -->
+<script>
+  (function (s, e, n, d, er) {
+    s['Sender'] = er;
+    s[er] = s[er] || function () {
+      (s[er].q = s[er].q || []).push(arguments)
+    }, s[er].l = 1 * new Date();
+    s[er].on = function(event, callback) {
+      s[er].listeners = s[er].listeners || {};
+      (s[er].listeners[event] = s[er].listeners[event] || []).push(callback);
+    };
+    var a = e.createElement(n),
+        m = e.getElementsByTagName(n)[0];
+    a.async = 1;
+    a.src = d;
+    m.parentNode.insertBefore(a, m)
+  })(window, document, 'script', 'https://cdn.sender.net/accounts_resources/universal.js', 'sender');
+  sender('0f8d3dc0ef5327')
+</script>
 </head>
 <body>
 <header class="scene">
@@ -23,8 +40,7 @@
   <p>Leave your email and I'll send it to you right away. After that, one small story every week, with one simple thing to try the same day.</p>
 
   <section class="signup" aria-label="Get the free video">
-    <!-- SENDER_FORM -->
-    <p class="placeholder">The sign-up form appears here.</p>
+    <div style="text-align: left" class="sender-form-field" data-sender-form-id="bad35c10fcd39802t9Z"></div>
   </section>
   <p class="fine">One email a week, and now and then a private video. You can unsubscribe at any time with one click. See the <a href="/privacy.html">privacy policy</a>.</p>
 
