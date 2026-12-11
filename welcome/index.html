@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your video · Obi Here Now</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="/style.css?v=20261211b">
+</head>
+<body class="welcome">
+<header class="scene">
+  <img src="/img/hero-960.jpg" alt="A misty lake at sunrise with a small lantern, painted in soft golden light">
+  <a class="mark" href="/"><b>Obi Here Now</b><i>small stories, deep lessons</i></a>
+</header>
+<main class="page">
+  <h1 id="wh">One small step, then your video</h1>
+  <p class="lead" id="wl">Gmail hides emails from new senders under <b>Promotions</b> or <b>Updates</b>, where they get lost. This 30-second step makes sure my weekly stories reach you.</p>
+
+  <section class="step-box" id="steps">
+    <div class="device-switch" role="tablist" aria-label="Your device">
+      <button type="button" role="tab" id="t-phone" aria-controls="p-phone">On my phone</button>
+      <button type="button" role="tab" id="t-computer" aria-controls="p-computer">On my computer</button>
+      <button type="button" role="tab" id="t-other" aria-controls="p-other">Not Gmail</button>
+    </div>
+
+    <div class="panel" id="p-phone" role="tabpanel" aria-labelledby="t-phone">
+      <ol>
+        <li>Open the Gmail app and find my email <b>"Here is the video I promised"</b> from <b>hello@obiherenow.com</b>. Look under <b>Promotions</b> or <b>Updates</b> (tap the ☰ menu, top left).</li>
+        <li>Open the email and tap the <b>three dots ⋮</b> at the top right.</li>
+        <li>Tap <b>Move to</b>.</li>
+        <li>Tap <b>Primary</b>. Done.</li>
+      </ol>
+      <p class="hint">Already in your Primary inbox? Then you're all set.</p>
+    </div>
+
+    <div class="panel" id="p-computer" role="tabpanel" aria-labelledby="t-computer" hidden>
+      <ol>
+        <li>Open Gmail and find my email <b>"Here is the video I promised"</b> from <b>hello@obiherenow.com</b> under the <b>Promotions</b> or <b>Updates</b> tab.</li>
+        <li>Drag it with your mouse onto the <b>Primary</b> tab.</li>
+        <li>Gmail asks "Do this for future messages?" Click <b>Yes</b>. Done.</li>
+      </ol>
+      <p class="hint">Already in your Primary inbox? Then you're all set.</p>
+    </div>
+
+    <div class="panel" id="p-other" role="tabpanel" aria-labelledby="t-other" hidden>
+      <ol>
+        <li>Add <b>hello@obiherenow.com</b> to your contacts.</li>
+        <li>If my email landed in spam or junk, mark it as <b>Not spam</b>.</li>
+      </ol>
+    </div>
+
+    <label class="done-check"><input type="checkbox" id="done"> I have done this step</label>
+    <button type="button" class="reveal" id="reveal" disabled>Show me my video</button>
+  </section>
+
+  <section class="video" id="video" hidden>
+    <h2>Give Joy a Chance</h2>
+    <div class="frame"><iframe id="yt" title="Give Joy a Chance" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+    <p>Watch it when you have a quiet moment, maybe with a cup of tea.</p>
+    <p><b>Then one more thing:</b> reply to my email and tell me <i>what is the one activity that makes you forget time?</i> I read every reply, and your reply also tells Gmail that my letters belong in your Primary inbox.</p>
+    <p class="sign">Warmly, Obi</p>
+  </section>
+</main>
+<footer><a href="/impressum.html">Impressum</a><a href="/privacy.html">Privacy</a></footer>
+<script>
+(function(){
+  var tabs = {phone:'p-phone', computer:'p-computer', other:'p-other'};
+  function show(k){
+    Object.keys(tabs).forEach(function(t){
+      var on = t===k;
+      document.getElementById(tabs[t]).hidden = !on;
+      var b = document.getElementById('t-'+t);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.classList.toggle('on', on);
+    });
+  }
+  Object.keys(tabs).forEach(function(t){
+    document.getElementById('t-'+t).addEventListener('click', function(){ show(t); });
+  });
+  show(/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) ? 'phone' : 'computer');
+  var done = document.getElementById('done'), btn = document.getElementById('reveal');
+  done.addEventListener('change', function(){ btn.disabled = !done.checked; });
+  btn.addEventListener('click', function(){
+    document.getElementById('yt').src = 'https://www.youtube-nocookie.com/embed/5svnLe7Mi7Y?rel=0';
+    document.getElementById('steps').hidden = true;
+    document.getElementById('wh').textContent = 'Thank you. Here is your video';
+    document.getElementById('wl').hidden = true;
+    var v = document.getElementById('video'); v.hidden = false; v.scrollIntoView({behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
