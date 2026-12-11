@@ -93,3 +93,25 @@ footer a{color:var(--muted);margin:0 .5rem}
   .home .about{grid-template-columns:5.5rem 1fr;gap:1.1rem}
   .home .about img{width:5.5rem;height:5.5rem}
 }
+
+/* portrait next to the name */
+.home .who{display:flex;align-items:center;gap:1.5rem;margin-bottom:1.25rem}
+.home .who img{width:11rem;height:11rem;border-radius:50%;object-fit:cover;border:4px solid var(--cream);box-shadow:0 10px 30px rgba(122,74,16,.18);flex:none}
+.home .who h1{margin:0 0 .35rem}
+.home .who .tag{margin:0}
+.home .about-text{max-width:36rem}
+.home .about-text p{margin:0 0 .6rem}
+@media (max-width:640px){
+  .home .who{flex-direction:column;align-items:flex-start;gap:1rem}
+  .home .who img{width:8.5rem;height:8.5rem}
+}
+.home .intro-text{max-width:38rem}
+.home .who h1{font-size:clamp(2.4rem,4.4vw,3.5rem);white-space:nowrap}
+/* v2: full square photo, no circle */
+.home .who{align-items:flex-end;gap:1.75rem}
+.home .who img{width:16rem;height:16rem;border-radius:18px;border:5px solid var(--cream)}
+.home .intro-text{max-width:42rem}
+@media (max-width:640px){.home .who img{width:100%;height:auto;max-width:22rem}}
+.home .who{flex-direction:column;align-items:flex-start;gap:1.25rem}
+.home .who img{width:18rem;height:18rem}
+@media (max-width:640px){.home .who img{width:15rem;height:15rem}}
