@@ -86,7 +86,7 @@ footer a{color:var(--muted);margin:0 .5rem}
 @media (min-width:860px){
   .home .intro{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:4rem}
   .home .join{margin-top:3.2rem}
-  .home .stories{grid-template-columns:1fr 1fr;gap:2.5rem}
+  .home .stories{grid-template-columns:repeat(3,1fr);gap:2rem}
 }
 @media (max-width:520px){
   .home .page{margin-top:-6rem}
