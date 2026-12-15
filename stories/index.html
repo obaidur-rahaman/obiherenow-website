@@ -9,7 +9,7 @@
 <meta property="og:title" content="One small story a week, by email">
 <meta property="og:description" content="Short stories with simple spiritual lessons, delivered to your inbox every week.">
 <meta property="og:image" content="https://obiherenow.com/img/hero.jpg">
-<link rel="stylesheet" href="/style.css?v=20261212a">
+<link rel="stylesheet" href="/style.css?v=20261215a">
 <script>
   (function (s, e, n, d, er) {
     s['Sender'] = er;
@@ -36,16 +36,26 @@
 </header>
 
 <main class="page">
-  <h1>Enjoy stories like these?</h1>
+  <h1>One small story a week, by email</h1>
   <p class="lead">Get one short story every week in your email, with one simple thing to try the same day.</p>
   <p>It's free. As a welcome, I'll also send you a short video, "Give Joy a Chance": a simple five-senses practice for busy days.</p>
 
-  <section class="signup" aria-label="Get the free video">
+  <section class="signup" id="signup" aria-label="Sign up">
     <div style="text-align: left" class="sender-form-field" data-sender-form-id="bad35c10fcd39802t9Z"></div>
   </section>
   <p class="fine">One email a week, and now and then a private video. You can unsubscribe at any time with one click. See the <a href="/privacy.html">privacy policy</a>.</p>
       <p class="note-tabs">After signing up, look for my email under <b>Promotions</b> or <b>Updates</b> in Gmail.</p>
 
+  <section class="sample" aria-label="A sample story">
+    <h2>Here's a taste</h2>
+    <p>A one-minute story: the monk and the snake who forgot how to hiss.</p>
+    <button class="sample-video" type="button" aria-label="Play the one-minute sample story">
+      <img src="/img/sample-snake.jpg" alt="Obi telling the story of the monk and the snake, with a painted village and a cobra behind him" width="540" height="960" loading="lazy">
+      <span class="play" aria-hidden="true"></span>
+    </button>
+    <p class="fine">The video plays from YouTube (privacy-enhanced mode) and loads only after you tap play.</p>
+    <p><a class="cta" href="#signup">Liked it? Get one every week</a></p>
+  </section>
   <section class="about" aria-label="About Obi">
     <img src="/img/obi.jpg" alt="Obi, smiling, outdoors" width="88" height="88">
     <div>
@@ -61,6 +71,15 @@
   <a href="/impressum.html">Impressum</a>
   <a href="/privacy.html">Privacy</a>
 </footer>
+<script>
+document.querySelectorAll('.sample-video').forEach(function(b){b.addEventListener('click',function(){
+ var f=document.createElement('iframe');
+ f.src='https://www.youtube-nocookie.com/embed/2EyEmJigztQ?autoplay=1&rel=0&playsinline=1';
+ f.title='Sample story: the monk and the snake';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;
+ b.replaceWith(f);f.className='sample-frame';
+ if(window.goatcounter&&goatcounter.count){goatcounter.count({path:'sample-play-stories',event:true});}
+});});
+</script>
 <script data-goatcounter="https://obiherenow.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
